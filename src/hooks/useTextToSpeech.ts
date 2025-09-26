@@ -22,7 +22,7 @@ export const useTextToSpeech = () => {
   const [voices, setVoices] = useState<Voice[]>([]);
   const [settings, setSettings] = useState<SpeechSettings>({
     rate: 1,
-    pitch: 0.5,
+    pitch: 1.0,
     volume: 1,
     voice: '',
   });
